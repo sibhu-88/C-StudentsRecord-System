@@ -30,7 +30,12 @@ int main(void)
         switch (choice)
         {
             case 'a':
-                add_new_record(&head);
+                char op;
+                do{
+                    add_new_record(&head);
+                    printf("DO you want add more (y/n): ");
+                    scanf(" %c",&op);
+                }while(op=='y');
                 break;
 
             case 'd':
